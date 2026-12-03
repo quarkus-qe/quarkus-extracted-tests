@@ -1,0 +1,4 @@
+io/quarkus/it/amazon/lambda/rest/resteasy/reactive/AmazonLambdaV1SimpleTestCase.class
+io/quarkus/it/amazon/lambda/rest/resteasy/reactive/AmazonLambdaV1SimpleIT.class
+io/quarkus/it/amazon/lambda/rest/resteasy/reactive/RootPathProfile.class
+io/quarkus/it/amazon/lambda/rest/resteasy/reactive/AmazonLambdaRootPathTestCase.class
